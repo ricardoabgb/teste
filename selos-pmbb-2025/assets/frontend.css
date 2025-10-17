@@ -1,0 +1,135 @@
+.smart-awards-form-wrapper {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 2rem;
+    border: 1px solid #e2e4e7;
+    border-radius: 6px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.smart-awards-message {
+    border-radius: 4px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.smart-awards-message.success {
+    background: #e7f7ee;
+    border: 1px solid #8bc34a;
+    color: #2e7d32;
+}
+
+.smart-awards-message.error {
+    background: #fdecea;
+    border: 1px solid #f44336;
+    color: #b71c1c;
+}
+
+.smart-awards-message ul {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.smart-awards-top-fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.smart-awards-top-fields .field label,
+.smart-awards-form .question-answer .answer-label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.smart-awards-top-fields input,
+.smart-awards-top-fields select {
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: 4px;
+    border: 1px solid #cfd8dc;
+}
+
+.smart-awards-category-group {
+    border: 1px solid #cfd8dc;
+    border-radius: 6px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    background: #f7f9fc;
+}
+
+.smart-awards-category-group legend {
+    font-size: 1.2rem;
+    font-weight: 700;
+    padding: 0 0.5rem;
+}
+
+.smart-awards-question {
+    border-bottom: 1px solid #dde3ea;
+    padding: 1rem 0;
+}
+
+.smart-awards-question:last-child {
+    border-bottom: none;
+}
+
+.smart-awards-question .question-text label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.smart-awards-question .question-answer label {
+    margin-right: 1rem;
+    font-weight: 500;
+}
+
+.smart-awards-question .question-documents {
+    margin-top: 1rem;
+}
+
+.smart-awards-question .document-instructions {
+    margin: 0 0 0.5rem 0;
+}
+
+.smart-awards-question .upload-label {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.smart-awards-question input[type="file"] {
+    display: block;
+}
+
+.smart-awards-submit {
+    text-align: right;
+}
+
+.smart-awards-button {
+    background: #0d47a1;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.smart-awards-button:hover {
+    background: #1565c0;
+}
+
+@media (max-width: 600px) {
+    .smart-awards-form-wrapper {
+        padding: 1.5rem;
+    }
+
+    .smart-awards-category-group {
+        padding: 1rem;
+    }
+}
