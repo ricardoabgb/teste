@@ -1,0 +1,41 @@
+.smart-awards-admin .smart-awards-categories {
+    display: grid;
+    gap: 2rem;
+}
+
+.smart-awards-admin .smart-awards-category {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    padding: 1.5rem;
+    border-radius: 4px;
+}
+
+.smart-awards-admin .smart-awards-question-row {
+    border: 1px solid #e2e4e7;
+    padding: 1rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    background: #f8f9fa;
+}
+
+.smart-awards-admin .smart-awards-question-row .field {
+    margin-bottom: 0.75rem;
+}
+
+.smart-awards-admin .smart-awards-question-row .field label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+.smart-awards-admin .smart-awards-question-row textarea {
+    width: 100%;
+}
+
+.smart-awards-admin .smart-awards-question-row .actions {
+    text-align: right;
+}
+
+.smart-awards-admin .add-question {
+    margin-top: 1rem;
+}
